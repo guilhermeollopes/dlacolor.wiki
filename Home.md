@@ -7,3 +7,6 @@ Por este motivo recomendamos que caso haja qualquer duvida sobre a utilização 
 Caso não encontre uma informação que precise, ou não encontre bugs na biblioteca, recomendamos criar uma Issue, mas caso encontre a resolução de um bug, você deve criar um Pull requests.
 
 ### Principais Tópicos
+
+
+* [Licença de Uso](https://github.com/guilhermeoliveiralopes/dlacolor/wiki/license)
