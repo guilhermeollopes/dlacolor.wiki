@@ -2,7 +2,7 @@
 
 A biblioteca **dlacolor**, tem como licença a licença **MIT**. Na onde deixa a biblioteca OpenSource, isto é, você pode utilizar a biblioteca em seus projetos comerciais ou pessoais, você também pode fazer suas modificações e criar seu próprio repositório com a biblioteca.
 
-Veja abaixo a licença tanto a original, que se encontra em inglês `_LICENSE_` no arquivo, quanto a versão traduzida:
+Veja abaixo a licença tanto a original, que se encontra em inglês `LICENSE` no arquivo, quanto a versão traduzida:
 
 ### Original
 
