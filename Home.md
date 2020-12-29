@@ -1,4 +1,4 @@
-# Bem Vindo a WIKI
+# Bem Vindo a Wiki
 
 Encontre aqui todas informações e instruções sobre a utilização da Biblioteca DLA Color. Todas informações encontradas nesta Wiki são escritas e revisadas pela própria equipe de criação da mesma. Nenhuma informação ou instrução encontrada nesta WIKI é feita por pessoas que desconhecem a biblioteca.
 
