@@ -8,3 +8,8 @@
 
  É recomendado usar portas **PWM**, desta forma você pode usar todos modos de definição da cor do LED, tendo assim maior precisão de cor. Caso você utilize uma porta que não seja **PWM**, você só poderá usar o setStatus.
 
+### Modelos
+
+ * **Exemplo Padrão:** *pinRGB nomedoled (r, g, b)*
+ * **Exemplo PWM** *pinRGB led1 (9, 10, 11)*
+ * **Exemplo Sem PWM** *led1.setRGB(2, 4, 7);*
