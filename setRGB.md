@@ -1,5 +1,3 @@
-# setRGB
-
 ### Sobre
 
  O setRGB, serve para caso você queira definir a cor do LED atravez de código de cor RGB. O codigo RGB é definido atravez de 3 numeros RGB que varião de 0 a 255.
