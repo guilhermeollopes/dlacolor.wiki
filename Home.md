@@ -12,3 +12,4 @@ Já caso você encontre um bug, mais você sabe como resolver o problema, recome
 
 
 * [Licença de Uso](https://github.com/guilhermeoliveiralopes/dlacolor/wiki/license)
+* [pinRGB](https://github.com/guilhermeoliveiralopes/dlacolor/wiki/pinRGB)
