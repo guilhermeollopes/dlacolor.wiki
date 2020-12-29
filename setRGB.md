@@ -6,7 +6,7 @@
 
 ### Requisitos de Uso
 
- É importante que para definir a cor com o **setRGB**, você deva usar pinos PWM, caso não use, a definição de cor não vai funcionar.
+ É importante que para definir a cor com o **setRGB**, que você deva usar pinos PWM, caso não use, a definição de cor não vai funcionar.
 
 ### Modelos
 
