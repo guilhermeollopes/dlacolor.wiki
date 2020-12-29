@@ -1,5 +1,3 @@
-# pinRGB
-
 ### Sobre
 
  O *pinRGB*, serve para você definir o nome do seu LED RGB que você usará durante todo o código. E é com o **pinRGB**, que você vai definir quais será os pinos que está conectado o R, G e B, do seu LED.
