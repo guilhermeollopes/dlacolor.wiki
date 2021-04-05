@@ -11,4 +11,4 @@
  * **Exemplo Padrão:** *nomedoled.setRGB(r, g, b);*
  * **Exemplo Vermelha:** *led1.setRGB(255, 0, 0);*
  * **Exemplo Verde:** *led1.setRGB(0, 2255, 0);*
- * **Exemplo Aqua:** *led1.setRGB(0, 255, 255;*
+ * **Exemplo Aqua:** *led1.setRGB(0, 255, 255);*
