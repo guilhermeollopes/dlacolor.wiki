@@ -9,7 +9,7 @@ Veja abaixo a licença tanto a original, que se encontra em inglês na pasta roo
 ```
 MIT License
 
-Copyright (c) 2020 GuilhermeOliveiraLopes
+Copyright (c) 2021 GuilhermeOliveiraLopes
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -37,7 +37,7 @@ pt-BR
 ```
 Licença MIT
 
-Copyright (c) 2020 GuilhermeOliveiraLopes
+Copyright (c) 2021 GuilhermeOliveiraLopes
 
 A permissão é concedida, gratuitamente, a qualquer pessoa que obtenha uma cópia
 deste software e arquivos de documentação associados (o "Software"), para lidar
